@@ -1509,5 +1509,305 @@
     "image": null,
     "source": "User-provided GED0083 capacitance reviewer",
     "category": "Capacitance"
+  },
+  {
+    "id": 54,
+    "question": "A car weighing 20 kN is placed on a hydraulic-press piston with a radius of 1.00 m. What force is needed on a piston with a radius of 10.0 cm?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "20 N"
+      },
+      {
+        "id": "B",
+        "text": "200 N"
+      },
+      {
+        "id": "C",
+        "text": "2,000 N"
+      },
+      {
+        "id": "D",
+        "text": "20,000 N"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "Equal pressure gives F₁/F₂ = A₁/A₂ = r₁²/r₂². Therefore, F₁ = 20,000(0.10²/1.00²) = 200 N.",
+    "image": null,
+    "source": "GED0083 Multiplication Style Quiz Reviewer document",
+    "category": "Fluid Mechanics"
+  },
+  {
+    "id": 55,
+    "question": "A 50 m steel tape is calibrated at 20 °C and used at 40 °C. If the coefficient of linear expansion is 11 × 10⁻⁶ °C⁻¹, what is its new length?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "50.0011 m"
+      },
+      {
+        "id": "B",
+        "text": "50.011 m"
+      },
+      {
+        "id": "C",
+        "text": "50.11 m"
+      },
+      {
+        "id": "D",
+        "text": "51.10 m"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "The increase is ΔL = αL₀ΔT = (11 × 10⁻⁶)(50)(20) = 0.011 m. Adding this to 50 m gives 50.011 m.",
+    "image": null,
+    "source": "GED0083 Multiplication Style Quiz Reviewer document",
+    "category": "Thermal Physics"
+  },
+  {
+    "id": 56,
+    "question": "A circular piece is cut from a rectangular plate. Which process makes it easier to pass the circular piece through the hole?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Heat both pieces"
+      },
+      {
+        "id": "B",
+        "text": "Cool the plate only"
+      },
+      {
+        "id": "C",
+        "text": "Cool the circular piece"
+      },
+      {
+        "id": "D",
+        "text": "Cool both pieces"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "Cooling only the circular piece makes it contract, while the hole remains the same size, so the piece passes through more easily.",
+    "image": null,
+    "source": "GED0083 Multiplication Style Quiz Reviewer document",
+    "category": "Thermal Physics"
+  },
+  {
+    "id": 57,
+    "question": "A 200 cm³ glass flask is full of mercury at 20 °C and heated to 100 °C. Given βglass = 1.20 × 10⁻⁵ K⁻¹ and βmercury = 18 × 10⁻⁵ K⁻¹, what volume of mercury overflows?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "0.192 cm³"
+      },
+      {
+        "id": "B",
+        "text": "2.688 cm³"
+      },
+      {
+        "id": "C",
+        "text": "2.880 cm³"
+      },
+      {
+        "id": "D",
+        "text": "3.072 cm³"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "Mercury expands by 2.88 cm³, while the flask expands by 0.192 cm³. The overflow is their difference: 2.88 - 0.192 = 2.688 cm³.",
+    "image": null,
+    "source": "GED0083 Multiplication Style Quiz Reviewer document",
+    "category": "Thermal Physics"
+  },
+  {
+    "id": 58,
+    "question": "A 65 g iron piece at 500 °C is placed in 635 g of water at 15 °C. Given ciron = 0.444 J/(g·°C) and cwater = 4.186 J/(g·°C), what is the final temperature?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "15.21 °C"
+      },
+      {
+        "id": "B",
+        "text": "20.21 °C"
+      },
+      {
+        "id": "C",
+        "text": "35.21 °C"
+      },
+      {
+        "id": "D",
+        "text": "50.21 °C"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "Setting heat gained by water equal to heat lost by iron gives (635)(4.186)(Tf - 15) = (65)(0.444)(500 - Tf), so Tf ≈ 20.21 °C.",
+    "image": null,
+    "source": "GED0083 Multiplication Style Quiz Reviewer document",
+    "category": "Thermal Physics"
+  },
+  {
+    "id": 59,
+    "question": "How much energy is needed to convert 100 g of ice at -40 °C into steam at 110 °C? Use cice = 2090 J/(kg·K), cwater = 4186 J/(kg·K), csteam = 2110 J/(kg·K), Lf = 334,000 J/kg, and Lv = 2,256,000 J/kg.",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "31,133 J"
+      },
+      {
+        "id": "B",
+        "text": "211,330 J"
+      },
+      {
+        "id": "C",
+        "text": "311,330 J"
+      },
+      {
+        "id": "D",
+        "text": "3,113,300 J"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "Add the five heating and phase-change stages: 8,360 + 33,400 + 41,860 + 225,600 + 2,110 = 311,330 J.",
+    "image": null,
+    "source": "GED0083 Multiplication Style Quiz Reviewer document",
+    "category": "Thermal Physics"
+  },
+  {
+    "id": 60,
+    "question": "A +1.0 nC charge at 2.0 cm and a -3.0 nC charge at 4.0 cm are both to the right of a +5.0 nC charge at the origin. What is the net force on the charge at the origin?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "2.81 × 10⁻⁵ N left"
+      },
+      {
+        "id": "B",
+        "text": "2.81 × 10⁻⁵ N right"
+      },
+      {
+        "id": "C",
+        "text": "1.97 × 10⁻⁴ N left"
+      },
+      {
+        "id": "D",
+        "text": "1.97 × 10⁻⁴ N right"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "The positive charge repels the origin charge left with 1.12 × 10⁻⁴ N, while the negative charge attracts it right with 8.43 × 10⁻⁵ N. Their difference is 2.81 × 10⁻⁵ N to the left.",
+    "image": null,
+    "source": "GED0083 Multiplication Style Quiz Reviewer document",
+    "category": "Electrostatics"
+  },
+  {
+    "id": 61,
+    "question": "An electron moves in the same direction as a uniform electric field. What happens to the work done by the electric force and to the electron's electric potential energy?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "W > 0, U increases"
+      },
+      {
+        "id": "B",
+        "text": "W > 0, U decreases"
+      },
+      {
+        "id": "C",
+        "text": "W < 0, U increases"
+      },
+      {
+        "id": "D",
+        "text": "W < 0, U decreases"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "An electron's force is opposite the electric field. Its force is therefore opposite its displacement, so W < 0; because ΔU = -W, its potential energy increases.",
+    "image": null,
+    "source": "GED0083 Multiplication Style Quiz Reviewer document",
+    "category": "Electrostatics"
+  },
+  {
+    "id": 62,
+    "question": "What is the total electric potential energy for q₁ = -e at x = 0, q₂ = +e at x = a, and q₃ = +e at x = 2a?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "-ke²/a"
+      },
+      {
+        "id": "B",
+        "text": "+ke²/(2a)"
+      },
+      {
+        "id": "C",
+        "text": "-ke²/(2a)"
+      },
+      {
+        "id": "D",
+        "text": "+2ke²/a"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "Summing the three pair energies gives -ke²/a - ke²/(2a) + ke²/a = -ke²/(2a).",
+    "image": null,
+    "source": "GED0083 Multiplication Style Quiz Reviewer document",
+    "category": "Electrostatics"
+  },
+  {
+    "id": 63,
+    "question": "A circuit has outer 1 Ω and 2 Ω resistors in series with a middle 8 Ω branch parallel to a right branch containing two 2 Ω resistors in series. What is the equivalent resistance?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "2.67 Ω"
+      },
+      {
+        "id": "B",
+        "text": "4.00 Ω"
+      },
+      {
+        "id": "C",
+        "text": "5.67 Ω"
+      },
+      {
+        "id": "D",
+        "text": "17.00 Ω"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "The right branch is 2 + 2 = 4 Ω. In parallel with 8 Ω, it gives (8 × 4)/(8 + 4) = 2.67 Ω. Adding the outer series resistors gives 1 + 2 + 2.67 = 5.67 Ω.",
+    "image": null,
+    "source": "GED0083 Multiplication Style Quiz Reviewer document",
+    "category": "Electric Circuits"
   }
 ]
