@@ -1809,5 +1809,696 @@
     "image": null,
     "source": "GED0083 Multiplication Style Quiz Reviewer document",
     "category": "Electric Circuits"
+  },
+  {
+    "id": 64,
+    "question": "Fluid _____ is the study of fluids at rest or in equilibrium positions.",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Statics"
+      },
+      {
+        "id": "B",
+        "text": "Dynamics"
+      },
+      {
+        "id": "C",
+        "text": "Motion"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "Fluid statics deals with fluids at rest and the forces acting on fluids in equilibrium.",
+    "image": null,
+    "source": "GED0083 Midterm Set B Complete Reviewer document",
+    "category": "Fluid Mechanics"
+  },
+  {
+    "id": 65,
+    "question": "A hydraulic system lifts a 6,000 kg truck. The truck is on a 1 m² piston, and force is applied to a 0.10 m² piston. What minimum force is required?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "580 N"
+      },
+      {
+        "id": "B",
+        "text": "5,880 N"
+      },
+      {
+        "id": "C",
+        "text": "588,000 N"
+      },
+      {
+        "id": "D",
+        "text": "600 N"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "The truck weighs 6,000(9.8) = 58,800 N. Equal pressure gives Fsmall = 58,800(0.10/1.00) = 5,880 N.",
+    "image": null,
+    "source": "GED0083 Midterm Set B Complete Reviewer document",
+    "category": "Fluid Mechanics"
+  },
+  {
+    "id": 66,
+    "question": "Ice, water, and seawater have densities of 0.92 × 10³, 1.00 × 10³, and 1.03 × 10³ kg/m³. What is their arrangement from bottom to top?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Seawater, water, ice"
+      },
+      {
+        "id": "B",
+        "text": "Ice, water, seawater"
+      },
+      {
+        "id": "C",
+        "text": "Water, seawater, ice"
+      },
+      {
+        "id": "D",
+        "text": "Seawater, ice, water"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "The densest material settles lowest. Seawater is densest, followed by water, while ice is least dense and stays on top.",
+    "image": null,
+    "source": "GED0083 Midterm Set B Complete Reviewer document",
+    "category": "Fluid Mechanics"
+  },
+  {
+    "id": 67,
+    "question": "Which liquid is easiest for humans to stay afloat in?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ice water"
+      },
+      {
+        "id": "B",
+        "text": "Fresh water"
+      },
+      {
+        "id": "C",
+        "text": "Seawater"
+      },
+      {
+        "id": "D",
+        "text": "They are all equally easy"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "Seawater is denser than fresh water, so it produces a greater buoyant force for the same displaced volume.",
+    "image": null,
+    "source": "GED0083 Midterm Set B Complete Reviewer document",
+    "category": "Fluid Mechanics"
+  },
+  {
+    "id": 68,
+    "question": "Air has a density of 1.20 kg/m³. What is the mass of air in a 100 m³ classroom?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "120 kg"
+      },
+      {
+        "id": "B",
+        "text": "240 kg"
+      },
+      {
+        "id": "C",
+        "text": "120 g"
+      },
+      {
+        "id": "D",
+        "text": "240 g"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "Mass is density times volume: m = ρV = (1.20 kg/m³)(100 m³) = 120 kg.",
+    "image": null,
+    "source": "GED0083 Midterm Set B Complete Reviewer document",
+    "category": "Fluid Mechanics"
+  },
+  {
+    "id": 69,
+    "question": "What is the buoyant force on a 58 kg object floating at rest on water?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "568.4 N upward"
+      },
+      {
+        "id": "B",
+        "text": "568.4 N downward"
+      },
+      {
+        "id": "C",
+        "text": "58 N upward"
+      },
+      {
+        "id": "D",
+        "text": "0 N"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "For an object floating at rest, buoyant force balances its weight: Fb = mg = 58(9.8) = 568.4 N upward.",
+    "image": null,
+    "source": "GED0083 Midterm Set B Complete Reviewer document",
+    "category": "Fluid Mechanics"
+  },
+  {
+    "id": 70,
+    "question": "A person has a temperature of 105 °F. What is this temperature in Celsius?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "76.11 °C"
+      },
+      {
+        "id": "B",
+        "text": "378 °C"
+      },
+      {
+        "id": "C",
+        "text": "131.40 °C"
+      },
+      {
+        "id": "D",
+        "text": "40.56 °C"
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "TC = (5/9)(TF - 32) = (5/9)(105 - 32) = 40.56 °C.",
+    "image": null,
+    "source": "GED0083 Midterm Set B Complete Reviewer document",
+    "category": "Thermal Physics"
+  },
+  {
+    "id": 71,
+    "question": "A temperature is 40.56 °C. What is this temperature in Kelvin using K = °C + 273?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "313.56 K"
+      },
+      {
+        "id": "B",
+        "text": "413.56 K"
+      },
+      {
+        "id": "C",
+        "text": "213.56 K"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "K = 40.56 + 273 = 313.56 K.",
+    "image": null,
+    "source": "GED0083 Midterm Set B Complete Reviewer document",
+    "category": "Thermal Physics"
+  },
+  {
+    "id": 72,
+    "question": "Rank the states of matter by degree of thermal expansion from highest to lowest.",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Liquid, gas, solid"
+      },
+      {
+        "id": "B",
+        "text": "Solid, liquid, gas"
+      },
+      {
+        "id": "C",
+        "text": "Gas, liquid, solid"
+      },
+      {
+        "id": "D",
+        "text": "Solid, gas, liquid"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "Gases generally expand the most, liquids expand less, and solids expand the least.",
+    "image": null,
+    "source": "GED0083 Midterm Set B Complete Reviewer document",
+    "category": "Thermal Physics"
+  },
+  {
+    "id": 73,
+    "question": "A 50.0 m steel tape is heated by 15 °C. If α = 1.2 × 10⁻⁵ K⁻¹, what is its change in length?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "0.009 m"
+      },
+      {
+        "id": "B",
+        "text": "0.021 m"
+      },
+      {
+        "id": "C",
+        "text": "0.003 m"
+      },
+      {
+        "id": "D",
+        "text": "0.090 m"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "ΔL = αL₀ΔT = (1.2 × 10⁻⁵)(50.0)(15) = 0.009 m.",
+    "image": null,
+    "source": "GED0083 Midterm Set B Complete Reviewer document",
+    "category": "Thermal Physics"
+  },
+  {
+    "id": 74,
+    "question": "How much heat is required to melt 1 kg of ice at its melting point? Use Lf = 334 kJ/kg.",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "4,186 kJ"
+      },
+      {
+        "id": "B",
+        "text": "4.186 kJ"
+      },
+      {
+        "id": "C",
+        "text": "3.34 kJ"
+      },
+      {
+        "id": "D",
+        "text": "334 kJ"
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "For melting, Q = mLf = (1 kg)(334 kJ/kg) = 334 kJ.",
+    "image": null,
+    "source": "GED0083 Midterm Set B Complete Reviewer document",
+    "category": "Thermal Physics"
+  },
+  {
+    "id": 75,
+    "question": "How is one calorie defined in terms of heating water?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Heat needed to raise 1 kg of water from 14.5 °C to 15.5 °C"
+      },
+      {
+        "id": "B",
+        "text": "Heat needed to raise 1 kg of water from 0 °C to 1 °C"
+      },
+      {
+        "id": "C",
+        "text": "Heat needed to raise 1 g of water from 14.5 °C to 15.5 °C"
+      },
+      {
+        "id": "D",
+        "text": "Heat needed to raise 1 g of water from 0 °C to 1 °C"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "One calorie is the heat needed to raise the temperature of 1 g of water by 1 °C, conventionally from 14.5 °C to 15.5 °C.",
+    "image": null,
+    "source": "GED0083 Midterm Set B Complete Reviewer document",
+    "category": "Thermal Physics"
+  },
+  {
+    "id": 76,
+    "question": "A gas absorbs 4 kJ of heat and performs 6 kJ of work. What is its change in internal energy?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "2,000 J"
+      },
+      {
+        "id": "B",
+        "text": "6,000 J"
+      },
+      {
+        "id": "C",
+        "text": "-2,000 J"
+      },
+      {
+        "id": "D",
+        "text": "60 kJ"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "Using ΔU = Q - W, ΔU = 4 kJ - 6 kJ = -2 kJ = -2,000 J.",
+    "image": null,
+    "source": "GED0083 Midterm Set B Complete Reviewer document",
+    "category": "Thermal Physics"
+  },
+  {
+    "id": 77,
+    "question": "Why do solids generally have lower volume expansion than liquids?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Their particles are not free to move around"
+      },
+      {
+        "id": "B",
+        "text": "Their particles are spaced farther apart"
+      },
+      {
+        "id": "C",
+        "text": "Their particles can take the shape of their container"
+      },
+      {
+        "id": "D",
+        "text": "Both B and C"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "Particles in a solid are strongly held near fixed positions, so heating produces less volume change than in a liquid.",
+    "image": null,
+    "source": "GED0083 Midterm Set B Complete Reviewer document",
+    "category": "Thermal Physics"
+  },
+  {
+    "id": 78,
+    "question": "What shirt color is best for staying cool in direct sunlight on a warm summer day?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "White"
+      },
+      {
+        "id": "B",
+        "text": "Black"
+      },
+      {
+        "id": "C",
+        "text": "Green"
+      },
+      {
+        "id": "D",
+        "text": "Blue"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "White surfaces reflect more incoming radiant energy and absorb less heat than darker colors.",
+    "image": null,
+    "source": "GED0083 Midterm Set B Complete Reviewer document",
+    "category": "Thermal Physics"
+  },
+  {
+    "id": 79,
+    "question": "A person receives 600 kcal of heat and performs 20 kJ plus 100 kJ of work. What is the change in internal energy? Use 1 kcal = 4.186 kJ.",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "480 kJ"
+      },
+      {
+        "id": "B",
+        "text": "2,391.6 kcal"
+      },
+      {
+        "id": "C",
+        "text": "2,391.6 kJ"
+      },
+      {
+        "id": "D",
+        "text": "480 kcal"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "The heat input is 600(4.186) = 2,511.6 kJ and total work is 120 kJ. Thus ΔU = Q - W = 2,391.6 kJ.",
+    "image": null,
+    "source": "GED0083 Midterm Set B Complete Reviewer document",
+    "category": "Thermal Physics"
+  },
+  {
+    "id": 80,
+    "question": "Which formula gives the heat absorbed when water changes from liquid to gas?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Q = -mLf"
+      },
+      {
+        "id": "B",
+        "text": "Q = +mLf"
+      },
+      {
+        "id": "C",
+        "text": "Q = -mLv"
+      },
+      {
+        "id": "D",
+        "text": "Q = +mLv"
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "Vaporization absorbs latent heat, so the positive heat input is Q = +mLv.",
+    "image": null,
+    "source": "GED0083 Midterm Set B Complete Reviewer document",
+    "category": "Thermal Physics"
+  },
+  {
+    "id": 81,
+    "question": "A 200 cm³ glass flask full of mercury is heated from 20 °C to 110 °C. Given βglass = 1.2 × 10⁻⁵ K⁻¹ and βmercury = 18 × 10⁻⁵ K⁻¹, how much mercury overflows?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "0.216 cm³"
+      },
+      {
+        "id": "B",
+        "text": "3.024 cm³"
+      },
+      {
+        "id": "C",
+        "text": "3.240 cm³"
+      },
+      {
+        "id": "D",
+        "text": "203.240 cm³"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "The flask expands by 0.216 cm³ and mercury expands by 3.240 cm³. The overflow is 3.240 - 0.216 = 3.024 cm³.",
+    "image": null,
+    "source": "GED0083 Midterm Set B Complete Reviewer document",
+    "category": "Thermal Physics"
+  },
+  {
+    "id": 82,
+    "question": "A 200 cm³ glass flask is heated from 20 °C to 110 °C. If βglass = 1.2 × 10⁻⁵ K⁻¹, what is the flask's final volume?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "200.000 cm³"
+      },
+      {
+        "id": "B",
+        "text": "200.216 cm³"
+      },
+      {
+        "id": "C",
+        "text": "203.024 cm³"
+      },
+      {
+        "id": "D",
+        "text": "203.240 cm³"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "The volume increase is ΔV = βV₀ΔT = (1.2 × 10⁻⁵)(200)(90) = 0.216 cm³, so the final volume is 200.216 cm³.",
+    "image": null,
+    "source": "GED0083 Midterm Set B Complete Reviewer document",
+    "category": "Thermal Physics"
+  },
+  {
+    "id": 83,
+    "question": "Mercury initially occupies 200 cm³ and is heated from 20 °C to 110 °C. If βmercury = 18 × 10⁻⁵ K⁻¹, what volume would it occupy after expanding?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "200.216 cm³"
+      },
+      {
+        "id": "B",
+        "text": "203.024 cm³"
+      },
+      {
+        "id": "C",
+        "text": "3.240 cm³"
+      },
+      {
+        "id": "D",
+        "text": "203.240 cm³"
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "Mercury expands by ΔV = (18 × 10⁻⁵)(200)(90) = 3.240 cm³, giving a final volume of 203.240 cm³.",
+    "image": null,
+    "source": "GED0083 Midterm Set B Complete Reviewer document",
+    "category": "Thermal Physics"
+  },
+  {
+    "id": 84,
+    "question": "A 70 g piece of iron at 550 °C is submerged in 500 g of water at 10 °C. Given ciron = 0.444 J/(g·°C) and cwater = 4.186 J/(g·°C), what equilibrium temperature do they reach?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "10.00 °C"
+      },
+      {
+        "id": "B",
+        "text": "17.90 °C"
+      },
+      {
+        "id": "C",
+        "text": "70.00 °C"
+      },
+      {
+        "id": "D",
+        "text": "550.00 °C"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "Energy balance gives (500)(4.186)(Tf - 10) + (70)(0.444)(Tf - 550) = 0, so Tf ≈ 17.90 °C.",
+    "image": null,
+    "source": "GED0083 Midterm Set B Complete Reviewer document",
+    "category": "Thermal Physics"
+  },
+  {
+    "id": 85,
+    "question": "A hot iron piece is submerged in cooler water in an insulated container. Which two statements correctly describe the energy transfer before equilibrium?",
+    "type": "multiple",
+    "options": [
+      {
+        "id": "A",
+        "text": "The iron loses energy"
+      },
+      {
+        "id": "B",
+        "text": "The iron gains energy"
+      },
+      {
+        "id": "C",
+        "text": "The water loses energy"
+      },
+      {
+        "id": "D",
+        "text": "The water gains energy"
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "D"
+    ],
+    "explanation": "Heat flows from the hotter iron to the cooler water, so the iron loses energy and the water gains the same amount.",
+    "image": null,
+    "source": "GED0083 Midterm Set B Complete Reviewer document",
+    "category": "Thermal Physics"
+  },
+  {
+    "id": 86,
+    "question": "How much total energy is needed to convert 150 g of ice at -30 °C completely into steam at 120 °C? Use cice = 2090, cwater = 4186, csteam = 2110 J/(kg·°C), Lf = 3.35 × 10⁵ J/kg, and Lv = 2.26 × 10⁶ J/kg.",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "9,405 J"
+      },
+      {
+        "id": "B",
+        "text": "389,250 J"
+      },
+      {
+        "id": "C",
+        "text": "467,775 J"
+      },
+      {
+        "id": "D",
+        "text": "477,180 J"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "Add ice warming (9,405 J), melting (50,250 J), water warming (62,790 J), vaporization (339,000 J), and steam warming (6,330 J): total 467,775 J.",
+    "image": null,
+    "source": "GED0083 Midterm Set B Complete Reviewer document",
+    "category": "Thermal Physics"
   }
 ]
