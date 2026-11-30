@@ -446,24 +446,29 @@ function submitAnswer(event) {
 
 function showCompletionFeedback(question, record) {
   const note = answerNoteMarkup(question);
-  if (record.status === "first") showFeedback("correct", "Correct Answer!", note, true);
-  else if (record.status === "second") showFeedback("correct", "Correct! You got it on your second try.", note, true);
-  else showFeedback("info", "Correct answer confirmed. You can continue.", note, true);
+  if (record.status === "first") showFeedback("correct", "Correct Answer!", "", note);
+  else if (record.status === "second") showFeedback("correct", "Correct! You got it on your second try.", "", note);
+  else showFeedback("info", "Correct answer confirmed. You can continue.", "", note);
 }
 
 function showRevealFeedback(question) {
   const answerText = answerLabels(question, question.correctAnswers);
-  showFeedback("info", `The correct answer is ${answerText}.`, `Select the green answer${question.correctAnswers.length > 1 ? "s" : ""} and submit once more to confirm. This confirmation will not count toward your score.${answerNoteMarkup(question)}`, true);
+  showFeedback(
+    "info",
+    `The correct answer is ${answerText}.`,
+    `Select the green answer${question.correctAnswers.length > 1 ? "s" : ""} and submit once more to confirm. This confirmation will not count toward your score.`,
+    answerNoteMarkup(question)
+  );
 }
 
 function answerNoteMarkup(question) {
   if (!question.explanation) return "";
-  return `<span class="answer-note"><strong>Why this is the answer</strong>${escapeHtml(question.explanation)}</span>`;
+  return `<span class="answer-note"><strong>Why this is the answer</strong><span>${escapeHtml(question.explanation)}</span></span>`;
 }
 
-function showFeedback(type, title, detail = "", allowHtml = false) {
+function showFeedback(type, title, detail = "", noteMarkup = "") {
   $("feedback").className = `feedback ${type}`;
-  $("feedback").innerHTML = `<strong>${escapeHtml(title)}</strong>${detail ? `<p>${allowHtml ? detail : escapeHtml(detail)}</p>` : ""}`;
+  $("feedback").innerHTML = `${noteMarkup}<strong>${escapeHtml(title)}</strong>${detail ? `<p>${escapeHtml(detail)}</p>` : ""}`;
 }
 
 function nextQuestion() {
