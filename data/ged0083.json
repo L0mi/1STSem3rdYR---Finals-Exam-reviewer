@@ -1066,5 +1066,448 @@
     "image": null,
     "source": "GED0083 Formative Reviewer document",
     "category": "Thermal Physics"
+  },
+  {
+    "id": 39,
+    "question": "The capacitance of a parallel-plate capacitor depends on which of the following? I. The plate area II. The plate separation III. The voltage of the capacitor",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "II only"
+      },
+      {
+        "id": "B",
+        "text": "II and III only"
+      },
+      {
+        "id": "C",
+        "text": "III only"
+      },
+      {
+        "id": "D",
+        "text": "I and II only"
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "For a parallel-plate capacitor, C = εA/d. Capacitance depends on plate area A and separation d, not on the applied voltage.",
+    "image": null,
+    "source": "User-provided GED0083 capacitance reviewer",
+    "category": "Capacitance"
+  },
+  {
+    "id": 40,
+    "question": "What is the factor by which capacitance increases when a dielectric is inserted between the plates of a capacitor?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Capacitor"
+      },
+      {
+        "id": "B",
+        "text": "Dielectric"
+      },
+      {
+        "id": "C",
+        "text": "Capacitance"
+      },
+      {
+        "id": "D",
+        "text": "Dielectric constant"
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "The dielectric constant κ is the ratio of the new capacitance to the original capacitance, so it gives the increase factor.",
+    "image": null,
+    "source": "User-provided GED0083 capacitance reviewer",
+    "category": "Capacitance"
+  },
+  {
+    "id": 41,
+    "question": "When a certain capacitor carries charges of 10 µC on its plates, the potential difference across its plates is 25 V. Which statements about this capacitor are true?",
+    "type": "multiple",
+    "options": [
+      {
+        "id": "A",
+        "text": "If we double the charge on its plates, the capacitance will not change."
+      },
+      {
+        "id": "B",
+        "text": "If we double the charge on its plates, the capacitance will also double."
+      },
+      {
+        "id": "C",
+        "text": "If we double the charge on its plates, the potential difference across the plates will drop to zero."
+      },
+      {
+        "id": "D",
+        "text": "If we double the charge on its plates, the potential difference across the plates will also double."
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "D"
+    ],
+    "explanation": "For the same capacitor, C remains constant. Since V = Q/C, doubling Q doubles the voltage from 25 V to 50 V, so both A and D are true.",
+    "image": null,
+    "source": "User-provided GED0083 capacitance reviewer",
+    "category": "Capacitance"
+  },
+  {
+    "id": 42,
+    "question": "Capacitance is the ratio of which quantities?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Potential difference between the plates to thickness of dielectric"
+      },
+      {
+        "id": "B",
+        "text": "Potential difference between the plates to plate spacing"
+      },
+      {
+        "id": "C",
+        "text": "Potential difference between the plates to charge"
+      },
+      {
+        "id": "D",
+        "text": "Charge to potential difference between the plates"
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "Capacitance is defined by C = Q/V, which is charge divided by the potential difference.",
+    "image": null,
+    "source": "User-provided GED0083 capacitance reviewer",
+    "category": "Capacitance"
+  },
+  {
+    "id": 43,
+    "question": "If the charge on a parallel-plate capacitor is doubled, what happens?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "The capacitance is doubled"
+      },
+      {
+        "id": "B",
+        "text": "The electric field is halved"
+      },
+      {
+        "id": "C",
+        "text": "The electric field is doubled"
+      },
+      {
+        "id": "D",
+        "text": "The capacitance is halved"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "With the plate area and dielectric unchanged, E = Q/(εA). Doubling Q therefore doubles the electric field, while capacitance stays constant.",
+    "image": null,
+    "source": "User-provided GED0083 capacitance reviewer",
+    "category": "Capacitance"
+  },
+  {
+    "id": 44,
+    "question": "If both the plate area and the plate separation of a parallel-plate capacitor are doubled, the capacitance is:",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "Halved"
+      },
+      {
+        "id": "B",
+        "text": "One-fourth the original"
+      },
+      {
+        "id": "C",
+        "text": "Doubled"
+      },
+      {
+        "id": "D",
+        "text": "Unchanged"
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "Because C = εA/d, doubling both A and d leaves their ratio A/d unchanged.",
+    "image": null,
+    "source": "User-provided GED0083 capacitance reviewer",
+    "category": "Capacitance"
+  },
+  {
+    "id": 45,
+    "question": "True or False: Capacitance is directly proportional to the dielectric constant and the distance between its plates and inversely proportional to the area of the plates.",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "C = κε₀A/d, so capacitance is directly proportional to dielectric constant and plate area, but inversely proportional to plate separation.",
+    "image": null,
+    "source": "User-provided GED0083 capacitance reviewer",
+    "category": "Capacitance"
+  },
+  {
+    "id": 46,
+    "question": "What potential difference is required across a 10 µF capacitor to give it a charge of 10 mC?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "100 V"
+      },
+      {
+        "id": "B",
+        "text": "10 V"
+      },
+      {
+        "id": "C",
+        "text": "1 kV"
+      },
+      {
+        "id": "D",
+        "text": "1 V"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "Using V = Q/C gives V = 0.010 C ÷ 10 × 10⁻⁶ F = 1000 V, or 1 kV.",
+    "image": null,
+    "source": "User-provided GED0083 capacitance reviewer",
+    "category": "Capacitance"
+  },
+  {
+    "id": 47,
+    "question": "How much energy is stored in a 10 µF capacitor charged to 500 V?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "1.25 C"
+      },
+      {
+        "id": "B",
+        "text": "0.025 µJ"
+      },
+      {
+        "id": "C",
+        "text": "1.25 mJ"
+      },
+      {
+        "id": "D",
+        "text": "1.25 J"
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "U = ½CV² = ½(10 × 10⁻⁶ F)(500 V)² = 1.25 J.",
+    "image": null,
+    "source": "User-provided GED0083 capacitance reviewer",
+    "category": "Capacitance"
+  },
+  {
+    "id": 48,
+    "question": "What is the charge on a 10 pF capacitor when the applied voltage is 10 kV?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "0.01 µC"
+      },
+      {
+        "id": "B",
+        "text": "0.1 C"
+      },
+      {
+        "id": "C",
+        "text": "100 µC"
+      },
+      {
+        "id": "D",
+        "text": "0.1 µC"
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "Q = CV = (10 × 10⁻¹² F)(10 × 10³ V) = 1 × 10⁻⁷ C = 0.1 µC.",
+    "image": null,
+    "source": "User-provided GED0083 capacitance reviewer",
+    "category": "Capacitance"
+  },
+  {
+    "id": 49,
+    "question": "A capacitor is charged through a potential difference of 200 V and carries a charge of 0.1 C. How much energy will it discharge?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "1 J"
+      },
+      {
+        "id": "B",
+        "text": "20 J"
+      },
+      {
+        "id": "C",
+        "text": "12 J"
+      },
+      {
+        "id": "D",
+        "text": "10 J"
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "The stored energy is U = ½QV = ½(0.1 C)(200 V) = 10 J.",
+    "image": null,
+    "source": "User-provided GED0083 capacitance reviewer",
+    "category": "Capacitance"
+  },
+  {
+    "id": 50,
+    "question": "Two parallel-plate capacitors are identical except that one has twice the plate area of the other. If the smaller capacitor has capacitance C, what is the capacitance of the larger one?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "C/2"
+      },
+      {
+        "id": "B",
+        "text": "C"
+      },
+      {
+        "id": "C",
+        "text": "4C"
+      },
+      {
+        "id": "D",
+        "text": "2C"
+      }
+    ],
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "Since C = εA/d, capacitance is directly proportional to plate area. Doubling the area gives 2C.",
+    "image": null,
+    "source": "User-provided GED0083 capacitance reviewer",
+    "category": "Capacitance"
+  },
+  {
+    "id": 51,
+    "question": "If the capacitance is 47 µF and the voltage across the capacitor is 6 V, how much energy is stored?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "5.94 × 10⁻² J"
+      },
+      {
+        "id": "B",
+        "text": "7.23 × 10⁻³ J"
+      },
+      {
+        "id": "C",
+        "text": "846 × 10⁻⁶ J"
+      },
+      {
+        "id": "D",
+        "text": "6.76 × 10⁻⁵ J"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "U = ½CV² = ½(47 × 10⁻⁶ F)(6 V)² = 846 × 10⁻⁶ J.",
+    "image": null,
+    "source": "User-provided GED0083 capacitance reviewer",
+    "category": "Capacitance"
+  },
+  {
+    "id": 52,
+    "question": "The plates of a parallel-plate capacitor are separated by 0.02 m and have a potential difference of 3000 V. What is the magnitude of the electric field between the plates?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "120 V/m"
+      },
+      {
+        "id": "B",
+        "text": "1.0 × 10⁵ V/m"
+      },
+      {
+        "id": "C",
+        "text": "1.5 × 10⁵ V/m"
+      },
+      {
+        "id": "D",
+        "text": "60 V/m"
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "For a uniform field, E = V/d = 3000 V ÷ 0.02 m = 1.5 × 10⁵ V/m.",
+    "image": null,
+    "source": "User-provided GED0083 capacitance reviewer",
+    "category": "Capacitance"
+  },
+  {
+    "id": 53,
+    "question": "A dielectric completely fills a parallel-plate capacitor and increases its capacitance by a factor of 4. What is the dielectric constant of the material?",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "4"
+      },
+      {
+        "id": "B",
+        "text": "2"
+      },
+      {
+        "id": "C",
+        "text": "0.4"
+      },
+      {
+        "id": "D",
+        "text": "¼"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "The dielectric constant is κ = C/C₀. A fourfold increase in capacitance therefore means κ = 4.",
+    "image": null,
+    "source": "User-provided GED0083 capacitance reviewer",
+    "category": "Capacitance"
   }
 ]

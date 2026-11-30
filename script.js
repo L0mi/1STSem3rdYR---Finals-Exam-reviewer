@@ -445,19 +445,25 @@ function submitAnswer(event) {
 }
 
 function showCompletionFeedback(question, record) {
-  if (record.status === "first") showFeedback("correct", "Correct Answer!", question.explanation);
-  else if (record.status === "second") showFeedback("correct", "Correct! You got it on your second try.", question.explanation);
-  else showFeedback("info", "Correct answer confirmed. You can continue.", question.explanation);
+  const note = answerNoteMarkup(question);
+  if (record.status === "first") showFeedback("correct", "Correct Answer!", note, true);
+  else if (record.status === "second") showFeedback("correct", "Correct! You got it on your second try.", note, true);
+  else showFeedback("info", "Correct answer confirmed. You can continue.", note, true);
 }
 
 function showRevealFeedback(question) {
   const answerText = answerLabels(question, question.correctAnswers);
-  showFeedback("info", `The correct answer is ${answerText}.`, `Select the green answer${question.correctAnswers.length > 1 ? "s" : ""} and submit once more to confirm. This confirmation will not count toward your score.${question.explanation ? `<br><br>${escapeHtml(question.explanation)}` : ""}`);
+  showFeedback("info", `The correct answer is ${answerText}.`, `Select the green answer${question.correctAnswers.length > 1 ? "s" : ""} and submit once more to confirm. This confirmation will not count toward your score.${answerNoteMarkup(question)}`, true);
 }
 
-function showFeedback(type, title, detail = "") {
+function answerNoteMarkup(question) {
+  if (!question.explanation) return "";
+  return `<span class="answer-note"><strong>Why this is the answer</strong>${escapeHtml(question.explanation)}</span>`;
+}
+
+function showFeedback(type, title, detail = "", allowHtml = false) {
   $("feedback").className = `feedback ${type}`;
-  $("feedback").innerHTML = `<strong>${escapeHtml(title)}</strong>${detail ? `<p>${detail.startsWith("Select the green") ? detail : escapeHtml(detail)}</p>` : ""}`;
+  $("feedback").innerHTML = `<strong>${escapeHtml(title)}</strong>${detail ? `<p>${allowHtml ? detail : escapeHtml(detail)}</p>` : ""}`;
 }
 
 function nextQuestion() {
