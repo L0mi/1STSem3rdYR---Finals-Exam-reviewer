@@ -3,6 +3,7 @@
 const SESSION_PREFIX = "ultiReviewerSessionV1:";
 const LEGACY_STORAGE_KEY = "ccnaEnsaReviewerSessionV1";
 const SOUND_KEY = "ccnaEnsaReviewerSoundV1";
+const FOCUS_MODE_KEY = "ultiReviewerFocusModeV1";
 
 const app = {
   courses: [],
@@ -16,7 +17,8 @@ const app = {
   reviewContext: "bank",
   showAnswers: true,
   expandAll: false,
-  soundEnabled: localStorage.getItem(SOUND_KEY) === "true"
+  soundEnabled: localStorage.getItem(SOUND_KEY) === "true",
+  focusMode: localStorage.getItem(FOCUS_MODE_KEY) === "true"
 };
 
 const $ = (id) => document.getElementById(id);
@@ -27,6 +29,7 @@ document.addEventListener("DOMContentLoaded", initialize);
 async function initialize() {
   bindEvents();
   updateSoundButton();
+  updateFocusMode();
 
   try {
     if (!Array.isArray(window.ULTI_COURSES) || window.ULTI_COURSES.length === 0) throw new Error("The course catalog is missing.");
@@ -62,6 +65,7 @@ function bindEvents() {
   $("homeButton").addEventListener("click", showSubjects);
   $("changeSubjectButton").addEventListener("click", showSubjects);
   $("soundButton").addEventListener("click", toggleSound);
+  $("focusModeButton").addEventListener("click", toggleFocusMode);
   $("startButton").addEventListener("click", startQuiz);
   $("continueButton").addEventListener("click", continueQuiz);
   $("resetButton").addEventListener("click", resetSavedProgress);
@@ -685,6 +689,22 @@ function updateSoundButton() {
   $("soundButton").classList.toggle("active", app.soundEnabled);
   $("soundButton").textContent = app.soundEnabled ? "♫" : "♪";
   $("soundButton").title = app.soundEnabled ? "Feedback sounds on" : "Feedback sounds off";
+}
+
+function toggleFocusMode() {
+  app.focusMode = !app.focusMode;
+  localStorage.setItem(FOCUS_MODE_KEY, String(app.focusMode));
+  updateFocusMode();
+}
+
+function updateFocusMode() {
+  document.body.classList.toggle("focus-mode", app.focusMode);
+  $("focusModeButton").classList.toggle("active", app.focusMode);
+  $("focusModeButton").setAttribute("aria-pressed", String(app.focusMode));
+  $("focusModeButton").setAttribute("aria-label", app.focusMode ? "Turn off Focus Mode" : "Turn on Focus Mode");
+  $("focusModeButton").title = app.focusMode ? "Focus Mode on — click to turn off" : "Turn on Focus Mode";
+  $("focusModeLabel").textContent = app.focusMode ? "Focus On" : "Focus";
+  $("focusModeButton").querySelector(".focus-icon").textContent = app.focusMode ? "●" : "◎";
 }
 
 function playTone(correct) {

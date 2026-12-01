@@ -2,6 +2,8 @@
 
 A beginner-friendly multi-course quiz and study website. It uses plain HTML, CSS, JavaScript, JSON, and browser LocalStorage—no framework or database is required.
 
+The optional **Focus Mode** reduces quiz-screen distractions, enlarges the active question and answer choices, and minimizes motion. Its on/off setting is saved on the device.
+
 Included subjects:
 
 - **IT0103 Networking** — 55 original CCNA 200-301 ENSA practice questions

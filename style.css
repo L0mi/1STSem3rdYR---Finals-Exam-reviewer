@@ -41,8 +41,11 @@ button { color: inherit; }
 .brand-button strong { font-size: .94rem; }
 .brand-button small { color: var(--muted); font-size: .7rem; }
 .brand-mark { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 12px; background: linear-gradient(135deg, var(--primary), var(--primary-2)); font-weight: 800; box-shadow: 0 8px 24px rgba(118,108,255,.3); }
+.topbar-actions { display: flex; align-items: center; gap: 8px; }
 .icon-button { width: 40px; height: 40px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); cursor: pointer; color: var(--muted); }
 .icon-button.active { color: var(--green); border-color: rgba(69,212,147,.5); }
+.focus-button { display: inline-flex; width: auto; min-width: 88px; padding: 0 12px; align-items: center; justify-content: center; gap: 7px; font-size: .72rem; font-weight: 800; }
+.focus-icon { font-size: .9rem; }
 main { flex: 1; }
 .screen { padding: 54px 0 70px; animation: screenIn .24s ease-out; }
 .center-screen { min-height: 65vh; display: grid; place-content: center; text-align: center; justify-items: center; }
@@ -160,6 +163,25 @@ fieldset { display: grid; gap: 11px; margin: 0; padding: 0; border: 0; }
 .answer-note span { display: block; color: #cbd1df; }
 .question-actions { display: flex; justify-content: flex-end; margin-top: 25px; }
 .shortcut-hint { color: #68738b; font-size: .72rem; text-align: center; }
+
+/* Focus Mode keeps one question visually dominant and removes optional quiz noise. */
+body.focus-mode { background: var(--bg); }
+body.focus-mode .screen { animation: none; }
+body.focus-mode #quizScreen { max-width: 920px; margin: 0 auto; padding-top: 30px; }
+body.focus-mode #quizScreen .quiz-header { max-width: 800px; margin: 0 auto; align-items: center; }
+body.focus-mode #quizScreen .quiz-header .eyebrow,
+body.focus-mode #quizScreen .stats-grid,
+body.focus-mode #quizScreen .shortcut-hint { display: none; }
+body.focus-mode #quizScreen .progress-track { max-width: 800px; height: 9px; margin: 16px auto 22px; }
+body.focus-mode #quizScreen .question-card { max-width: 800px; padding: clamp(26px, 5vw, 46px); background: var(--surface); box-shadow: 0 0 0 1px rgba(118,108,255,.12); }
+body.focus-mode #quizScreen .question-card.transitioning { animation: none; }
+body.focus-mode #quizScreen .question-card h2 { max-width: 42ch; margin: 23px 0 30px; font-size: clamp(1.45rem, 3.4vw, 2rem); line-height: 1.45; }
+body.focus-mode #quizScreen fieldset { gap: 14px; }
+body.focus-mode #quizScreen .option { min-height: 72px; padding: 14px 18px; background: #0d1320; transition: none; }
+body.focus-mode #quizScreen .option:hover { transform: none; }
+body.focus-mode #quizScreen .option-text { font-size: 1rem; line-height: 1.5; }
+body.focus-mode #quizScreen .question-actions .button { min-width: 170px; min-height: 52px; }
+body.focus-mode .streak-toast { display: none !important; }
 .results-hero { text-align: center; }
 .results-hero h1 { font-size: clamp(2.3rem, 6vw, 3.8rem); }
 .results-hero p { color: var(--muted); }
@@ -232,6 +254,8 @@ footer { display: flex; justify-content: space-between; gap: 20px; padding: 23px
 @media (max-width: 480px) {
   .app-shell { width: min(100% - 22px, 1120px); }
   .topbar { min-height: 68px; }
+  .focus-button { width: 40px; min-width: 40px; padding: 0; }
+  .focus-button-label { display: none; }
   .hero h1 { font-size: 2.35rem; }
   .subject-hero h1 { font-size: 2.8rem; }
   .course-nav { align-items: flex-start; }
